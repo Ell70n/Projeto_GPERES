@@ -9,6 +9,67 @@ body{
     font-family: Arial, sans-serif;
 }
 
+header{
+    background: #164E3B;
+    width: 100%; 
+}
+
+header nav{
+    padding: 30px 2.90%;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    flex-wrap: wrap; 
+    gap: 20px;
+    max-width: 1920px;
+    margin: 0 auto;
+}
+
+header nav #logotipo{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+header nav #logotipo img{
+    width: 70px;
+    height: auto;
+    background-color: #ffff;
+    border-radius: 100px;
+}
+
+header nav #logotipo p{
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+header nav #navs{
+    width: 60%;
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+header nav #navs .botoes_header {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 10px 16px; 
+}
+
+header nav #navs .botoes_header:hover{
+    background-color: #257345;
+    border-radius: 15px;
+}
+
+header nav ul #lcl{
+    background-color: #257345;
+    border-radius: 50px;
+    padding: 13px 10px 13px;
+}
+
 section{
     width: 95%;
     height: 1600px;
@@ -18,13 +79,28 @@ section{
 section .sobre{
     width: 40%;
     height: 25%;
-    border: 1px solid black;
     margin: auto;
     display: flex;
     flex-direction: column;
     align-items: center;
     margin-top: 5%;
     margin-bottom: 5%;
+}
+
+section .sobre #titulo_principal{
+    font-size: 70px;
+    font-weight: bold;
+    color: #059669;
+    margin-bottom: 1%;
+    
+}
+
+section .sobre p{
+    margin-bottom: 5%;
+    font-size: 20px;
+    color: #4B5563;
+    font-weight: bold;
+    
 }
 
 section .sobre #linha_sobre{
@@ -35,9 +111,54 @@ section .sobre #linha_sobre{
 
 section .sobre #botoes{
     width: 100%;
-    height: 15%;
-    border: 1px solid black;
+    height: 12%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
 }
+
+/* Estilo base para TODOS os botões */
+section .sobre #botoes .botao_baixo {
+    display: flex;             
+    align-items: center;       
+    justify-content: center;   
+    width: 28%;
+    height: 50px;              
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;     
+    transition: background-color 0.3s ease;
+}
+
+
+section .sobre #botoes #botao_azul {
+    background-color: #2563EB;
+}
+
+section .sobre #botoes #botao_azul:hover {
+    background-color: #929292;
+    transition: 0.2s;
+}
+
+section .sobre #botoes #botao_verde {
+    background-color: #16A34A;
+}
+
+section .sobre #botoes #botao_verde:hover {
+    background-color: #929292;
+    transition: 0.2s;
+}
+
+section .sobre #botoes #botao_laranja {
+    background-color: #EA580C;
+}
+
+section .sobre #botoes #botao_laranja:hover {
+    background-color: #929292;
+    transition: 0.2s;
+}
+
 
 section #linha_geral{
     width: 100%;
@@ -56,8 +177,141 @@ section #caixas{
     justify-content: space-between;
 }
 
-section #caixas .caixinha{
+section #caixas #caixinha_azul{
     width: 30%;
     height: 100%;
-    border: 1px solid black;
+    border-style: solid;
+    border-color: #2563EB;
+    border-width: 7px 2px 2px 2px;
+    border-radius: 15px;
+    background-color: white;
+    padding-top: 1.5%;
+    padding-left: 1.5%;
+    padding-right: 1.5%;
+}
+
+section #caixas #caixinha_azul .titulo{
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 6%;
+    margin-bottom: 6%;
+}
+
+section #caixas #caixinha_verde .titulo{
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 6%;
+    margin-bottom: 6%;
+}
+
+section #caixas #caixinha_amarelo .titulo{
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 6%;
+    margin-bottom: 6%;
+}
+
+section #caixas #caixinha_verde{
+    width: 30%;
+    height: 100%;
+    border-style: solid;
+    border-color: #059669;
+    border-width: 7px 2px 2px 2px;
+    border-radius: 15px;
+    background-color: white;
+    padding-top: 1.5%;
+    padding-left: 1.5%;
+    padding-right: 1.5%;
+}
+
+section #caixas #caixinha_amarelo{
+    width: 30%;
+    height: 100%;
+    border-style: solid;
+    border-color: #F59E0B;
+    border-width: 7px 2px 2px 2px;
+    border-radius: 15px;
+    background-color: white;
+    padding-top: 1.5%;
+    padding-left: 1.5%;
+    padding-right: 1.5%;
+}
+
+section #caixas #caixinha_azul #caixinha_imagem_azul{
+    width: 15%;
+    height: 20%;
+    border-radius: 15px;
+    background-color: #2563EB;
+
+    
+}
+
+section #caixas #caixinha_azul #caixinha_imagem_azul img{
+    width: 50%;
+    height: 50%;
+    margin-top: 22%;
+    margin-left: 22%;
+
+    
+}
+
+section #caixas #caixinha_verde #caixinha_imagem_verde{
+    width: 15%;
+    height: 20%;
+    border-radius: 15px;
+    background-color: #059669;
+
+    
+}
+
+section #caixas #caixinha_verde #caixinha_imagem_verde img{
+    width: 50%;
+    height: 50%;
+    margin-top: 22%;
+    margin-left: 22%;
+
+    
+}
+
+section #caixas #caixinha_amarelo #caixinha_imagem_amarelo{
+    width: 15%;
+    height: 20%;
+    border-radius: 15px;
+    background-color: #F59E0B;
+
+    
+}
+
+section #caixas #caixinha_amarelo #caixinha_imagem_amarelo img{
+    width: 50%;
+    height: 50%;
+    margin-top: 22%;
+    margin-left: 22%;
+
+    
+}
+
+section .sobre #titulo_baixo{
+    font-size: 40px;
+    color: #059669;
+}
+
+footer{
+    background-color: #164E3B;
+    display: flex;
+    flex-direction: column;
+    padding: 50px;
+    text-align: center;
+    gap: 5px;
+    margin: 0px;
+}
+
+footer #titulo5{
+    color: #ffff;
+    font-size: 21px;
+}
+
+footer p{
+    color: #54B992;
+    font-size: 18px;
 }
