@@ -1,0 +1,532 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background: #F4F6F0;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+header {
+    background: #164E3B;
+    width: 100%;
+}
+
+header nav {
+    padding: 40px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1920px;
+    margin: 0 auto;
+}
+
+header nav #logotipo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+header nav #logotipo img {
+    width: 70px;
+    height: auto;
+    background-color: #ffff;
+    border-radius: 100px;
+}
+
+header nav #logotipo p {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+header nav ul {
+    font-size: 19px;
+    padding: 0;
+    color: white;
+    list-style-type: none;
+    display: flex;
+    gap: 30px;
+    flex-wrap: nowrap;
+    align-items: center;
+
+}
+
+header nav #navs{
+    width: 60%;
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+header nav #navs .botoes_header {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 10px 16px; 
+}
+
+header nav #navs .botoes_header:hover{
+    background-color: #257345;
+    border-radius: 15px;
+}
+
+#master #secao1 {
+    padding: 165px 5% 50px;
+    width: 100%;
+    max-width: 1780px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#master #secao1 .titulo1 {
+    font-size: 54px;
+    font-weight: bold;
+    color: #155D37;
+}
+
+#master #secao1 p {
+    font-size: 24px;
+    color: #475569;
+    padding: 20px 0px 0px;
+}
+
+#master #secao2 {
+    padding: 165px 5% 165px;
+    width: 100%;
+    max-width: 1780px;
+    margin: 0 auto;
+}
+
+#master #secao2 #container {
+    border-radius: 35px;
+    background-color: #ffff;
+}
+
+#master #secao2 #container #cabeçalho {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 40px 20px 20px;
+}
+
+#master #secao2 #container #cabeçalho p {
+    color: #114B32;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+#master #secao2 #container #cabeçalho .botoes button {
+    background-color: #a6f4d6;
+    color: #164E3B;
+    width: 53px;
+    height: 53px;
+    border: none;
+    border-radius: 100px;
+    font-size: 20px;
+}
+
+#master #secao2 #container #lista ul {
+    justify-content: center;
+    list-style-type: none;
+    display: flex;
+    gap: 175px;
+    padding: 30px 0px 30px;
+}
+
+#master #secao2 #container #calendario {
+    display: flex;
+    flex-direction: column;
+    padding: 0px 30px 30px;
+    margin: 0px 0px 50px;
+}
+
+#master #secao2 #container #calendario #semana1 {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+}
+
+#master #secao2 #container #calendario #semana1 .dias {
+    width: 100%;
+    max-width: 196px;
+    height: 123px;
+    background-color: #F8FAFC;
+    border: 1px solid #F1F5F9;
+    margin: 5px 5px 5px;
+    border-radius: 24px;
+}
+
+#master #secao2 #container #calendario #semana1 .dias .nro {
+    color: #475569;
+    font-size: 18px;
+    padding: 20px 10px;
+}
+
+#master #secao2 #container #calendario #semana1 .dias .tipoorg{
+    font-size: 17px;
+    color: #ffff;
+    background-color: #57331A;
+    border-radius: 100px;
+    text-align: center;
+    padding: 5px 10px 5px;
+    margin: 30px 0px 10px;
+}
+
+#master #secao2 #container #calendario #semana1 .dias .tipoppl{
+    font-size: 17px;
+    color: #ffff;
+    background-color: #2563EB;
+    border-radius: 100px;
+    text-align: center;
+    padding: 5px 10px 5px;
+    margin: 30px 0px 10px;
+}
+
+#master #secao2 #container #calendario #semana1 .dias .tipomtl{
+    font-size: 17px;
+    color: #ffff;
+    background-color: #D97706;
+    border-radius: 100px;
+    text-align: center;
+    padding: 5px 10px 5px;
+    margin: 30px 0px 10px;
+}
+
+#master #secao2 #container #calendario #semana1 .dias .tipovdr{
+    font-size: 17px;
+    color: #ffff;
+    background-color: #059669;
+    border-radius: 100px;
+    text-align: center;
+    padding: 5px 10px 5px;
+    margin: 30px 0px 10px;
+}
+
+#master #secao2 #container #calendario #semana2 {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+}
+
+#master #secao2 #container #calendario #semana2 .dias {
+    width: 100%;
+    max-width: 196px;
+    height: 123px;
+    background-color: #F8FAFC;
+    border: 1px solid #F1F5F9;
+    margin: 5px 5px 5px;
+    border-radius: 24px;
+}
+
+#master #secao2 #container #calendario #semana2 .dias .tipoorg{
+    font-size: 17px;
+    color: #ffff;
+    background-color: #57331A;
+    border-radius: 100px;
+    text-align: center;
+    padding: 5px 10px 5px;
+    margin: 30px 0px 10px;
+}
+
+#master #secao2 #container #calendario #semana2 .dias .tipoppl{
+    font-size: 17px;
+    color: #ffff;
+    background-color: #2563EB;
+    border-radius: 100px;
+    text-align: center;
+    padding: 5px 10px 5px;
+    margin: 30px 0px 10px;
+}
+
+#master #secao2 #container #calendario #semana2 .dias .tipopla{
+    font-size: 17px;
+    color: #ffff;
+    background-color: #DC2626;
+    border-radius: 100px;
+    text-align: center;
+    padding: 5px 10px 5px;
+    margin: 30px 0px 10px;
+}
+
+#master #secao2 #container #calendario #semana2 .dias .nro {
+    color: #475569;
+    font-size: 18px;
+    padding: 20px 10px;
+}
+
+#master #secao2 #container #calendario #semana3 {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+}
+
+#master #secao2 #container #calendario #semana3 .dias {
+    width: 100%;
+    max-width: 196px;
+    height: 123px;
+    background-color: #F8FAFC;
+    border: 1px solid #F1F5F9;
+    margin: 5px 5px 5px;
+    border-radius: 24px;
+}
+
+
+#master #secao2 #container #calendario #semana3 .dias .tipoorg{
+    font-size: 17px;
+    color: #ffff;
+    background-color: #57331A;
+    border-radius: 100px;
+    text-align: center;
+    padding: 5px 10px 5px;
+    margin: 30px 0px 10px;
+}
+
+#master #secao2 #container #calendario #semana3 .dias .tipoppl{
+    font-size: 17px;
+    color: #ffff;
+    background-color: #2563EB;
+    border-radius: 100px;
+    text-align: center;
+    padding: 5px 10px 5px;
+    margin: 30px 0px 10px;
+}
+
+#master #secao2 #container #calendario #semana3 .dias .tipomtl{
+    font-size: 17px;
+    color: #ffff;
+    background-color: #D97706;
+    border-radius: 100px;
+    text-align: center;
+    padding: 5px 10px 5px;
+    margin: 30px 0px 10px;
+}
+
+#master #secao2 #container #calendario #semana3 .dias .tipovdr{
+    font-size: 17px;
+    color: #ffff;
+    background-color: #059669;
+    border-radius: 100px;
+    text-align: center;
+    padding: 5px 10px 5px;
+    margin: 30px 0px 10px;
+}
+
+#master #secao2 #container #calendario #semana3 .dias .nro {
+    color: #475569;
+    font-size: 18px;
+    padding: 20px 10px;
+}
+
+#master #secao2 #container #calendario #semana4 {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+}
+
+#master #secao2 #container #calendario #semana4 .dias {
+    width: 100%;
+    max-width: 196px;
+    height: 123px;
+    background-color: #F8FAFC;
+    border: 1px solid #F1F5F9;
+    margin: 5px 5px 5px;
+    border-radius: 24px;
+}
+
+#master #secao2 #container #calendario #semana4 .dias .tipoorg{
+    font-size: 17px;
+    color: #ffff;
+    background-color: #57331A;
+    border-radius: 100px;
+    text-align: center;
+    padding: 5px 10px 5px;
+    margin: 30px 0px 10px;
+}
+
+#master #secao2 #container #calendario #semana4 .dias .tipoppl{
+    font-size: 17px;
+    color: #ffff;
+    background-color: #2563EB;
+    border-radius: 100px;
+    text-align: center;
+    padding: 5px 10px 5px;
+    margin: 30px 0px 10px;
+}
+
+#master #secao2 #container #calendario #semana4 .dias .tipopla{
+    font-size: 17px;
+    color: #ffff;
+    background-color: #DC2626;
+    border-radius: 100px;
+    text-align: center;
+    padding: 5px 10px 5px;
+    margin: 30px 0px 10px;
+}
+
+#master #secao2 #container #calendario #semana4 .dias .nro {
+    color: #475569;
+    font-size: 18px;
+    padding: 20px 10px;
+}
+
+#master #secao2 #container #calendario #semana5 {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+}
+
+#master #secao2 #container #calendario #semana5 .dias {
+    width: 100%;
+    max-width: 196px;
+    height: 123px;
+    background-color: #F8FAFC;
+    border: 1px solid #F1F5F9;
+    margin: 5px 5px 5px;
+    border-radius: 24px;
+}
+
+#master #secao2 #container #calendario #semana5 .dias .tipoorg{
+    font-size: 17px;
+    color: #ffff;
+    background-color: #57331A;
+    border-radius: 100px;
+    text-align: center;
+    padding: 5px 10px 5px;
+    margin: 30px 0px 10px;
+}
+
+#master #secao2 #container #calendario #semana5 .dias .nro {
+    color: #475569;
+    font-size: 18px;
+    padding: 20px 10px;
+}
+
+#master #secao2 #container #calendario #semana5 .diasn {
+    width: 100%;
+    max-width: 196px;
+    height: 123px;
+    margin: 5px 5px 5px;
+
+}
+
+#master #secao2 #container #opcoes ul {
+    display: flex;
+    list-style-type: none;
+    gap: 50px;
+    padding: 30px;
+}
+
+#master #secao2 #container #opcoes ul #forma1 {
+    border-radius: 100px;
+    width: 18px;
+    height: 18px;
+    background-color: #2563EB;
+}
+
+#master #secao2  #container #opcoes ul #forma2 {
+    border-radius: 100px;
+    width: 18px;
+    height: 18px;
+    background-color: #DC2626;
+}
+
+#master #secao2  #container #opcoes ul #forma3 {
+    border-radius: 100px;
+    width: 18px;
+    height: 18px;
+    background-color: #059669;
+}
+
+#master #secao2 #container #opcoes ul #forma4 {
+    border-radius: 100px;
+    width: 18px;
+    height: 18px;
+    background-color: #D97706;
+}
+
+#master #secao2 #container #opcoes ul #forma5 {
+    border-radius: 100px;
+    width: 18px;
+    height: 18px;
+    background-color: #57331A;
+}
+
+#master #secao3 {
+    padding: 165px 5% 165px;
+    width: 100%;
+    max-width: 1780px;
+    margin: 0 auto;
+}
+
+#master #secao3 #cards {
+    display: flex;
+    gap: 30px;
+}
+
+#master #secao3 #cards #card1 {
+    width: 100%;
+    max-width: 587px;
+    height: 187px;
+    background-color: #ffff;
+    display: flex;
+}
+
+#master #secao3 #cards #card1 #linha1 {
+    width: 7px;
+    height: 100%;
+    background-color: #1E6B47;
+    border-radius: 24px;
+}
+
+#master #secao3 #cards #card1 #linha2 {
+    width: 7px;
+    height: 100%;
+    background-color: #2563eb;
+    border-radius: 24px;
+}
+
+#master #secao3 #cards #card1 #linha3 {
+    width: 7px;
+    height: 100%;
+    background-color: #D97706;
+    border-radius: 24px;
+}
+
+#master #secao3 #cards #card1 .texto .titulo3 {
+    font-size: 21px;
+    font-weight: bold;
+    color: #1E293B;
+    padding: 30px 30px 10px;
+}
+
+#master #secao3 #cards #card1 .texto .subtexto {
+    font-size: 18px;
+    color: #475569;
+    padding: 0px 30px 10px;
+}
+
+footer {
+    background-color: #164E3B;
+    display: flex;
+    flex-direction: column;
+    padding: 50px;
+    text-align: center;
+    gap: 5px;
+    margin: 0px;
+}
+
+footer #titulo5 {
+    color: #ffff;
+    font-size: 21px;
+}
+
+footer p {
+    color: #54B992;
+    font-size: 18px;
+}
