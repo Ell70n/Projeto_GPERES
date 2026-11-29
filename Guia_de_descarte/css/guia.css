@@ -15,26 +15,31 @@ header {
 }
 
 header nav {
-    padding: 40px 5%;
+    width: 100%;
+    max-width: 1920px;
+    min-height: 100px;
+    box-sizing: border-box;
+    padding: 20px 2.90%;
+    margin: 0 auto;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
-    max-width: 1920px;
-    margin: 0 auto;
+    flex-wrap: nowrap;
+    gap: 30px;
 }
 
 header nav #logotipo {
     display: flex;
     align-items: center;
     gap: 16px;
+    flex-shrink: 0;
 }
 
 header nav #logotipo img {
     width: 70px;
     height: auto;
-    background-color: #ffff;
+    background-color: #fff;
     border-radius: 100px;
 }
 
@@ -42,36 +47,29 @@ header nav #logotipo p {
     color: white;
     font-size: 30px;
     font-weight: bold;
+    margin: 0;
+    white-space: nowrap;
 }
 
-header nav ul {
-    font-size: 19px;
-    padding: 0;
-    color: white;
-    list-style-type: none;
+header nav #navs {
+    flex: 1;
     display: flex;
-    gap: 30px;
-    flex-wrap: nowrap;
     align-items: center;
-
-}
-
-header nav #navs{
-    width: 60%;
-    height: 40px;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
+    justify-content: flex-end;
+    gap: 10px;
+    min-width: 0;
+    height: auto;
 }
 
 header nav #navs .botoes_header {
     color: white;
     text-decoration: none;
     font-size: 20px;
-    padding: 10px 16px; 
+    padding: 10px 16px;
+    white-space: nowrap;
 }
 
-header nav #navs .botoes_header:hover{
+header nav #navs .botoes_header:hover {
     background-color: #257345;
     border-radius: 15px;
 }
@@ -87,9 +85,9 @@ main{
 }
 
 #inicio #titulo{
-    font-size: 56px;
-    font-weight: 800;
-    color: #15803D;
+    font-size: 70px;
+    font-weight: bold;
+    color: #155D37;
     margin-bottom: 8px;
 }
 
